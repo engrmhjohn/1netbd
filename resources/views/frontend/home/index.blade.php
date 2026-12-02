@@ -59,7 +59,8 @@
                 <h2 class="text-center fw-semibold">Our Popular Packages</h2>
                 <span class="landing-title"></span>
                 <div class="col-lg-12 text-center">
-                <small class="text-danger fw-bold">5% VAT will be added on all the packages</small>
+                <small class="text-danger fw-bold">5% VAT will be added on all the packages</small> <br>
+                <small class="text-danger fw-bold">500 BDT will be charged for a public IP</small>
             </div>
             </div>
             <div class="row">
