@@ -1,0 +1,76 @@
+[18-Mar-2026 03:06:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/database.php on line 18
+[18-May-2026 03:03:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/database.php on line 18
+[18-May-2026 03:03:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/mail.php on line 16
+[18-May-2026 03:03:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/services.php on line 18
+[15-Jun-2026 01:43:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/database.php on line 18
+[15-Jun-2026 01:43:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/app.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/app.php on line 19
+[15-Jun-2026 01:43:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/mail.php on line 16
+[15-Jun-2026 01:43:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/services.php on line 18
+[15-Jun-2026 01:43:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/cache.php on line 18
+[15-Jun-2026 04:36:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/cache.php on line 18
+[15-Jun-2026 04:36:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/database.php on line 18
+[15-Jun-2026 04:36:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/queue.php on line 16
+[15-Jun-2026 04:36:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/session.php on line 21
+[15-Jun-2026 04:36:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/app.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/app.php on line 19
+[04-Sep-2026 23:11:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/database.php on line 18
+[25-Nov-2026 12:24:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/app.php:19
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/app.php on line 19
+[25-Nov-2026 12:24:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/database.php on line 18
+[25-Nov-2026 12:24:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/mail.php on line 16
+[25-Nov-2026 12:24:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/netbdcom/public_html/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/netbdcom/public_html/config/services.php on line 18
