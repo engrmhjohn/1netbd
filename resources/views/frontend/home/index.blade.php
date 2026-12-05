@@ -81,6 +81,7 @@
                                     <h1> <strong>{{ $package->en_amount_label }} {{ $package->en_amount }}</strong>
                                         <span>/month</span>
                                     </h1>
+                                     <small>+ 5% VAT applicable</small>
                                 </div>
                             </div>
                             <div class="package_body">

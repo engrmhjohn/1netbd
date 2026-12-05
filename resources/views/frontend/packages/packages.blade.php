@@ -24,6 +24,7 @@
                     </div>
                     <div class="package_title mt-3">
                         <h1>{{ $package->en_amount_label }} {{ $package->en_amount }} <span>/month</span></h1>
+                                <small>+ 5% VAT applicable</small>
                     </div>
                 </div>
                 <div class="package_body">
