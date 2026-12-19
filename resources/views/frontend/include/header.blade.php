@@ -30,6 +30,11 @@
                                         class="side-menu__label">Contact US</span></a>
                             </li>
                             <li class="slide">
+                                <a class="btn btn-primary" href="http://10.100.100.10/" target="_blank" rel="noopener noreferrer">
+                                    <span class="side-menu__label">FTP</span>
+                                </a>
+                            </li>
+                            <li class="slide">
                                 <a href="{{ route('login') }}"><span
                                         class="side-menu__label">Login</span></a>
                             </li>
